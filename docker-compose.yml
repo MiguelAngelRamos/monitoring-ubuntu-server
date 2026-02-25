@@ -43,7 +43,7 @@ services:
       - loki
 
   sonarqube:
-    image: sonarqube:lts-community
+    image: sonarqube:26.1.0.118079-community
     container_name: sonarqube
     restart: unless-stopped
     depends_on:
